@@ -27,6 +27,66 @@
   <itunes:explicit>no</itunes:explicit>
   <item>
     <itunes:episodeType>full</itunes:episodeType>
+    <itunes:title>STP098: Proxying</itunes:title>
+    <itunes:episode>98</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <title>STP098: Proxying</title>
+    <link>https://schluesseltechnologie-podcast.de/098-applikationsspezifische-netzwerkstrukturen</link>
+    <itunes:author>Xyrillian Noises</itunes:author>
+    <itunes:subtitle></itunes:subtitle>
+    <itunes:summary>Nach einer Weiterleitung mitels Proxy geht es heute einen Schritt weiter und damit zum VPN. Es geht auch mal wieder um Vertrauen; und wir schließen mit der Erkenntnis, dass die Werbung lügt.</itunes:summary>
+    <description>Nach einer Weiterleitung mitels Proxy geht es heute einen Schritt weiter und damit zum VPN. Es geht auch mal wieder um Vertrauen; und wir schließen mit der Erkenntnis, dass die Werbung lügt.</description>
+    <content:encoded>&lt;p&gt;Nach einer Weiterleitung mitels Proxy geht es heute einen Schritt weiter und damit zum VPN. Es geht auch mal wieder um Vertrauen; und wir schließen mit der Erkenntnis, dass die Werbung lügt.&lt;/p&gt;&lt;h2&gt;Shownotes&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;a href=&#34;https://de.wikipedia.org/w/index.php?title=Virtual_Private_Network&amp;amp;oldid=266327940&#34;&gt;VPN (Virtuelles Privates Netzwerk)&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Rückbezug STP097 (Proxying): Weiterleitung einer Anfrage an einen Server durch einen Proxy (Stellvertreter)&lt;/li&gt;
+&lt;li&gt;Rückbezug STP005 (Netzwerk-Schichtenmodell): Verschachtelung von Nutzdaten in mehrere Ebenen von Protokollen (z.B. Applikation -&amp;gt; TLS -&amp;gt; TCP -&amp;gt; IP -&amp;gt; Ethernet), damit prinzipiell Verschachtelung fast jeden Protokolls in jedes andere Protokoll möglich&lt;/li&gt;
+&lt;li&gt;VPN als Kombination beider Ideen: Bündelung sämtlicher Arten von Netzwerkverkehr (nicht nur bestimmte Protokolle wie HTTP) durch einen &amp;quot;Netzwerktunnel&amp;quot;&lt;/li&gt;
+&lt;li&gt;entweder damit Zugriff auf ein (namensgebendes) privates Netzwerk, oder am Ende des Tunnels Zugriff auf das gesamte Internet&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Anwendungsfälle für Option 1: VPN als Zugang zu einem privaten Netzwerk (d.h. getunnelter Netzwerkverkehr beschränkt sich auf einen vordefinierten Bereich von IP-Adressen)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Zugriff für Mitarbeiter auf firmeninternes Netzwerk, unabhängig vom Standort: firmeninternes Netzwerk selber nicht aus dem Internet erreichbar, bis auf den VPN-Zugangspunkt, der Authentifizierung/Authorisierung regelt -&amp;gt; VPN als Perimeterschutz&lt;/li&gt;
+&lt;li&gt;in Xyrills privater Infrastruktur: Vernetzung aller Systeme (von Cloud-Server über Desktop-PC bis Notebook) unabhängig von der Netzwerkanbindung (damit z.B. Zugriff von unterwegs auf das Datengrab zuhause, und Metriksammlung)&lt;/li&gt;
+&lt;li&gt;außerdem bei Xyrill im Einsatz: VPN zwischen den PCs einer Spielerunde, um einen Multiplayer-Server wie im LAN zu betreiben&lt;/li&gt;
+&lt;li&gt;Software hierfür: &lt;a href=&#34;https://www.wireguard.com/&#34;&gt;WireGuard&lt;/a&gt;, &lt;a href=&#34;https://openvpn.net/&#34;&gt;OpenVPN&lt;/a&gt;, &lt;a href=&#34;https://github.com/sshuttle/sshuttle&#34;&gt;sshuttle&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Anwendungsfälle für Option 2: VPN als Tunnel zum Zugriff auf das Internet allgemein&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Umgehung von Geoblocking oder ortsspezifischen Zensurmaßnahmen&lt;/li&gt;
+&lt;li&gt;Verschleierung der eigenen IP-Adresse gegenüber dem Zielserver (Gegenmaßnahme gegen Tracking; aber evtl. anfällig gegen Rate Limits oder Blocking, wenn Scraper oder Angreifer dieselben VPN-Endpunkte nutzen)&lt;/li&gt;
+&lt;li&gt;Verschleierung des eigenen Datenverkehrs gegenüber anderen im selben Netz (z.B. gegenüber dem Arbeitgeber)
+&lt;ul&gt;
+&lt;li&gt;der Fall &amp;quot;öffentliches WLAN&amp;quot; wird allerdings von der Werbung der VPN-Anbieter maßlos übertrieben: unverschlüsselt sind  heutzutage eigentlich nur DNS-Anfragen, TLS-SNI, evtl. E-Mail-Abruf (wenn man nicht im Mailprogramm TLS eingestellt hat; bei Verwendung von STARTTLS dieses auf &amp;quot;erfordern&amp;quot; stellen)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;vgl. STP048 (Vertrauen): VPN-Anbieter kann den eigenen Datenverkehr mitlesen (soweit nicht anderweitig verschlüsselt, z.B. TLS)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <chapters xmlns="http://podlove.de/simple-chapters">
+          <chapter start="00:00:00" title="Intro, Begrüßung, Derailing"  />
+          <chapter start="00:04:50" title="Auffrischung Schichtenmodell"  />
+          <chapter start="00:10:46" title="Die Idee von VPN"  />
+          <chapter start="00:21:12" title="VPN-Option 1: Tor zur Heimat"  />
+          <chapter start="00:33:41" title="VPN-Option 2: Tor zum Internet"  />
+          <chapter start="00:50:14" title="Rückgriff Vertrauen"  />
+      </chapters>
+      <enclosure length="50674703" url="https://dl.xyrillian.de/noises/stp-098-applikationsspezifische-netzwerkstrukturen.mp3" type="audio/mpeg"/>
+      <enclosure length="31370987" url="https://dl.xyrillian.de/noises/stp-098-applikationsspezifische-netzwerkstrukturen.ogg" type="audio/ogg"/>
+      <enclosure length="19017601" url="https://dl.xyrillian.de/noises/stp-098-applikationsspezifische-netzwerkstrukturen.opus" type="audio/opus"/>
+    <guid>https://xyrillian.de/id/stp/098-applikationsspezifische-netzwerkstrukturen/</guid>
+    <pubDate>Thu, 05 Nov 2026 10:05:00 GMT</pubDate>
+    <itunes:duration>52:21</itunes:duration>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <itunes:episodeType>full</itunes:episodeType>
     <itunes:title>STP097: Proxying</itunes:title>
     <itunes:episode>97</itunes:episode>
     <itunes:season>1</itunes:season>

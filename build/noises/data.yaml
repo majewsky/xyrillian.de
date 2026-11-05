@@ -1642,3 +1642,16 @@ files:
       shownotes: true # in file
 
     music: *music-like-stp-000
+
+  - show: stp
+    episode: 98
+    slug: 098-applikationsspezifische-netzwerkstrukturen
+    title: Proxying
+    pubtime: 1793873100 # 2026-11-05
+
+    markdown:
+      description: |
+        Nach einer Weiterleitung mitels Proxy geht es heute einen Schritt weiter und damit zum VPN. Es geht auch mal wieder um Vertrauen; und wir schließen mit der Erkenntnis, dass die Werbung lügt.
+      shownotes: true # in file
+
+    music: *music-like-stp-000

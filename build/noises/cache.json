@@ -8246,6 +8246,61 @@
           "title": "Umgehung von Zugangsbeschränkung"
         }
       ]
+    },
+    "stp:098-applikationsspezifische-netzwerkstrukturen": {
+      "length_secs": 3141,
+      "downloads": [
+        {
+          "format": "MP3",
+          "mime_type": "audio/mpeg",
+          "filename": "stp-098-applikationsspezifische-netzwerkstrukturen.mp3",
+          "size_bytes": 50674703
+        },
+        {
+          "format": "Ogg Vorbis",
+          "mime_type": "audio/ogg",
+          "filename": "stp-098-applikationsspezifische-netzwerkstrukturen.ogg",
+          "size_bytes": 31370987
+        },
+        {
+          "format": "Opus",
+          "mime_type": "audio/opus",
+          "filename": "stp-098-applikationsspezifische-netzwerkstrukturen.opus",
+          "size_bytes": 19017601
+        }
+      ],
+      "chapters": [
+        {
+          "start_secs": 0,
+          "end_secs": 290,
+          "title": "Intro, Begrüßung, Derailing"
+        },
+        {
+          "start_secs": 290,
+          "end_secs": 646,
+          "title": "Auffrischung Schichtenmodell"
+        },
+        {
+          "start_secs": 646,
+          "end_secs": 1272,
+          "title": "Die Idee von VPN"
+        },
+        {
+          "start_secs": 1272,
+          "end_secs": 2021,
+          "title": "VPN-Option 1: Tor zur Heimat"
+        },
+        {
+          "start_secs": 2021,
+          "end_secs": 3014,
+          "title": "VPN-Option 2: Tor zum Internet"
+        },
+        {
+          "start_secs": 3014,
+          "end_secs": 3141.162,
+          "title": "Rückgriff Vertrauen"
+        }
+      ]
     }
   }
 }

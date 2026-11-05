@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proxying - Xyrillian Noises</title>
+  <link rel="stylesheet" href="/res/xyrillian.css" />
+</head>
+<body class="noises episode-stp has-nav-top-card">
+  <nav class="top-card">
+    <div>
+      <a href="/noises/">
+        <img class="sitelogo" src="/res/logo-noises.svg" alt="Xyrillian Noises Hörfunkproduktion">
+      </a>
+    </div>
+  </nav>
+  <header>
+    <a class="coverart" href="/noises/stp/">
+      <img src="/res/cover-stp.svg" alt="Cover-Art für: Schlüsseltechnologie">
+    </a>
+    <h2><a href="/noises/stp">Schlüsseltechnologie</a> #98 vom 5. November 2026</h2>
+    <h1>Proxying</h1>
+      <p>Nach einer Weiterleitung mitels Proxy geht es heute einen Schritt weiter und damit zum VPN. Es geht auch mal wieder um Vertrauen; und wir schließen mit der Erkenntnis, dass die Werbung lügt.</p>
+      <p><strong>Länge:</strong> 52:21 Minuten</p>
+  </header>
+    <audio controls preload="none">
+        <source src="/dl/stp-098-applikationsspezifische-netzwerkstrukturen.mp3" type="audio/mpeg">
+        <source src="/dl/stp-098-applikationsspezifische-netzwerkstrukturen.ogg" type="audio/ogg">
+        <source src="/dl/stp-098-applikationsspezifische-netzwerkstrukturen.opus" type="audio/opus">
+      <div class="audio-not-supported">
+        <span>Webplayer nicht vom Browser unterstützt</span>
+      </div>
+    </audio>
+    <div id="chapters">
+      <div class="chapter" data-start="0" data-end="290">
+        <div class="chapter-progress"><div class="chapter-progress-filler">&nbsp;</div></div>
+        <span class="chapter-start" title="Zur Kapitelmarke springen">00:00</span>
+        <span class="chapter-title">Intro, Begrüßung, Derailing</span>
+      </div>
+      <div class="chapter" data-start="290" data-end="646">
+        <div class="chapter-progress"><div class="chapter-progress-filler">&nbsp;</div></div>
+        <span class="chapter-start" title="Zur Kapitelmarke springen">04:50</span>
+        <span class="chapter-title">Auffrischung Schichtenmodell</span>
+      </div>
+      <div class="chapter" data-start="646" data-end="1272">
+        <div class="chapter-progress"><div class="chapter-progress-filler">&nbsp;</div></div>
+        <span class="chapter-start" title="Zur Kapitelmarke springen">10:46</span>
+        <span class="chapter-title">Die Idee von VPN</span>
+      </div>
+      <div class="chapter" data-start="1272" data-end="2021">
+        <div class="chapter-progress"><div class="chapter-progress-filler">&nbsp;</div></div>
+        <span class="chapter-start" title="Zur Kapitelmarke springen">21:12</span>
+        <span class="chapter-title">VPN-Option 1: Tor zur Heimat</span>
+      </div>
+      <div class="chapter" data-start="2021" data-end="3014">
+        <div class="chapter-progress"><div class="chapter-progress-filler">&nbsp;</div></div>
+        <span class="chapter-start" title="Zur Kapitelmarke springen">33:41</span>
+        <span class="chapter-title">VPN-Option 2: Tor zum Internet</span>
+      </div>
+      <div class="chapter" data-start="3014" data-end="3141.162">
+        <div class="chapter-progress"><div class="chapter-progress-filler">&nbsp;</div></div>
+        <span class="chapter-start" title="Zur Kapitelmarke springen">50:14</span>
+        <span class="chapter-title">Rückgriff Vertrauen</span>
+      </div>
+    </div>
+    <section>
+      <h3>Download</h3>
+      <ul>
+          <li><a href="/dl/stp-098-applikationsspezifische-netzwerkstrukturen.mp3">MP3</a> (48,3 MiB)</li>
+          <li><a href="/dl/stp-098-applikationsspezifische-netzwerkstrukturen.ogg">Ogg Vorbis</a> (29,9 MiB)</li>
+          <li><a href="/dl/stp-098-applikationsspezifische-netzwerkstrukturen.opus">Opus</a> (18,1 MiB)</li>
+      </ul>
+    </section>
+    <section class="shownotes">
+      <h3>Shownotes</h3>
+      <p><ul>
+<li>
+<p><a href="https://de.wikipedia.org/w/index.php?title=Virtual_Private_Network&amp;oldid=266327940">VPN (Virtuelles Privates Netzwerk)</a></p>
+<ul>
+<li>Rückbezug STP097 (Proxying): Weiterleitung einer Anfrage an einen Server durch einen Proxy (Stellvertreter)</li>
+<li>Rückbezug STP005 (Netzwerk-Schichtenmodell): Verschachtelung von Nutzdaten in mehrere Ebenen von Protokollen (z.B. Applikation -&gt; TLS -&gt; TCP -&gt; IP -&gt; Ethernet), damit prinzipiell Verschachtelung fast jeden Protokolls in jedes andere Protokoll möglich</li>
+<li>VPN als Kombination beider Ideen: Bündelung sämtlicher Arten von Netzwerkverkehr (nicht nur bestimmte Protokolle wie HTTP) durch einen &quot;Netzwerktunnel&quot;</li>
+<li>entweder damit Zugriff auf ein (namensgebendes) privates Netzwerk, oder am Ende des Tunnels Zugriff auf das gesamte Internet</li>
+</ul>
+</li>
+<li>
+<p>Anwendungsfälle für Option 1: VPN als Zugang zu einem privaten Netzwerk (d.h. getunnelter Netzwerkverkehr beschränkt sich auf einen vordefinierten Bereich von IP-Adressen)</p>
+<ul>
+<li>Zugriff für Mitarbeiter auf firmeninternes Netzwerk, unabhängig vom Standort: firmeninternes Netzwerk selber nicht aus dem Internet erreichbar, bis auf den VPN-Zugangspunkt, der Authentifizierung/Authorisierung regelt -&gt; VPN als Perimeterschutz</li>
+<li>in Xyrills privater Infrastruktur: Vernetzung aller Systeme (von Cloud-Server über Desktop-PC bis Notebook) unabhängig von der Netzwerkanbindung (damit z.B. Zugriff von unterwegs auf das Datengrab zuhause, und Metriksammlung)</li>
+<li>außerdem bei Xyrill im Einsatz: VPN zwischen den PCs einer Spielerunde, um einen Multiplayer-Server wie im LAN zu betreiben</li>
+<li>Software hierfür: <a href="https://www.wireguard.com/">WireGuard</a>, <a href="https://openvpn.net/">OpenVPN</a>, <a href="https://github.com/sshuttle/sshuttle">sshuttle</a></li>
+</ul>
+</li>
+<li>
+<p>Anwendungsfälle für Option 2: VPN als Tunnel zum Zugriff auf das Internet allgemein</p>
+<ul>
+<li>Umgehung von Geoblocking oder ortsspezifischen Zensurmaßnahmen</li>
+<li>Verschleierung der eigenen IP-Adresse gegenüber dem Zielserver (Gegenmaßnahme gegen Tracking; aber evtl. anfällig gegen Rate Limits oder Blocking, wenn Scraper oder Angreifer dieselben VPN-Endpunkte nutzen)</li>
+<li>Verschleierung des eigenen Datenverkehrs gegenüber anderen im selben Netz (z.B. gegenüber dem Arbeitgeber)
+<ul>
+<li>der Fall &quot;öffentliches WLAN&quot; wird allerdings von der Werbung der VPN-Anbieter maßlos übertrieben: unverschlüsselt sind  heutzutage eigentlich nur DNS-Anfragen, TLS-SNI, evtl. E-Mail-Abruf (wenn man nicht im Mailprogramm TLS eingestellt hat; bei Verwendung von STARTTLS dieses auf &quot;erfordern&quot; stellen)</li>
+</ul>
+</li>
+<li>vgl. STP048 (Vertrauen): VPN-Anbieter kann den eigenen Datenverkehr mitlesen (soweit nicht anderweitig verschlüsselt, z.B. TLS)</li>
+</ul>
+</li>
+</ul></p>
+    </section>
+    <section>
+      <h3>Audioquellen<span>&nbsp;in Abspielreihenfolge (soweit nicht gemeinfrei)</span></h3>
+      <ul>
+          <li><a href="https://freesound.org/people/MastersDisaster/sounds/218115/">MastersDisaster: &quot;Switch ON - Livingroom (Sample)&quot;</a></li>
+          <li><a href="https://freesound.org/people/Garuda1982/sounds/538915/">Garuda1982: &quot;Switch on the fluorescent tube sound effect&quot;</a></li>
+          <li><a href="https://www.youtube.com/watch?v=n8Yo-wD-QTo&amp;t=129s">Konrad Zuse: &quot;HR-Fernsehbericht von 1958&quot;</a></li>
+          <li><a href="https://www.youtube.com/watch?v=jbrMBOF61e0&amp;t=9s">Donald Knuth: &quot;Lehrveranstaltung von 1981&quot;</a></li>
+      </ul>
+    </section>
+
+  <footer class="legal">
+    <a href="/legal/de/">Impressum/Datenschutz</a>
+  </footer>
+  <script async src="/res/chapter-marks.js"></script>
+</body>
+</html>
