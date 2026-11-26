@@ -8301,6 +8301,91 @@
           "title": "Rückgriff Vertrauen"
         }
       ]
+    },
+    "stp:099-dinge-des-alltags": {
+      "length_secs": 5476,
+      "downloads": [
+        {
+          "format": "MP3",
+          "mime_type": "audio/mpeg",
+          "filename": "stp-099-dinge-des-alltags.mp3",
+          "size_bytes": 88042160
+        },
+        {
+          "format": "Ogg Vorbis",
+          "mime_type": "audio/ogg",
+          "filename": "stp-099-dinge-des-alltags.ogg",
+          "size_bytes": 55707480
+        },
+        {
+          "format": "Opus",
+          "mime_type": "audio/opus",
+          "filename": "stp-099-dinge-des-alltags.opus",
+          "size_bytes": 32676750
+        }
+      ],
+      "chapters": [
+        {
+          "start_secs": 0,
+          "end_secs": 1098,
+          "title": "Intro"
+        },
+        {
+          "start_secs": 1098,
+          "end_secs": 1491,
+          "title": "Wissen im Kopf vs. in der Welt abspeichern"
+        },
+        {
+          "start_secs": 1491,
+          "end_secs": 1846,
+          "title": "Grundkonzept 1: Entdeckbarkeit"
+        },
+        {
+          "start_secs": 1846,
+          "end_secs": 2141,
+          "title": "Grundkonzept 2: Feedback"
+        },
+        {
+          "start_secs": 2141,
+          "end_secs": 2743,
+          "title": "Grundkonzept 3: Konzeptionelles Modell"
+        },
+        {
+          "start_secs": 2743,
+          "end_secs": 3126,
+          "title": "Grundkonzept 4: Affordances"
+        },
+        {
+          "start_secs": 3126,
+          "end_secs": 3319,
+          "title": "Grundkonzept 5: Kennzeichen"
+        },
+        {
+          "start_secs": 3319,
+          "end_secs": 3655,
+          "title": "Grundkonzept 6: Beschränkungen"
+        },
+        {
+          "start_secs": 3655,
+          "end_secs": 3993,
+          "title": "Grundkonzept 7: Mappings"
+        },
+        {
+          "start_secs": 3993,
+          "end_secs": 4517,
+          "title": "Menschliches Versagen"
+        },
+        {
+          "start_secs": 4517,
+          "end_secs": 4854,
+          "title": "Zum Stil des Buches"
+        },
+        {
+          "start_secs": 4854,
+          "end_secs": 5476.591,
+          "title": "Abendgedanken"
+        }
+      ]
     }
   }
 }

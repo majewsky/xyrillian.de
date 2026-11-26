@@ -1655,3 +1655,16 @@ files:
       shownotes: true # in file
 
     music: *music-like-stp-000
+
+  - show: stp
+    episode: 99
+    slug: 099-dinge-des-alltags
+    title: "Literatur: Dinge des Alltags"
+    pubtime: 1795725000 # 2026-11-26
+
+    markdown:
+      description: |
+        Heute gibts den leicht aufgräumten Mitschnitt von den Datenspuren 2026. Darin findet erneut eine Buchbesprechung statt. Diesmal kommt das Buch von einem durchaus einflussreichen Designer u.&nbsp;a.&nbsp;von Apple.
+      shownotes: true # in file
+
+    music: *music-like-stp-000

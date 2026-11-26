@@ -27,6 +27,230 @@
   <itunes:explicit>no</itunes:explicit>
   <item>
     <itunes:episodeType>full</itunes:episodeType>
+    <itunes:title>STP099: Literatur: Dinge des Alltags</itunes:title>
+    <itunes:episode>99</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <title>STP099: Literatur: Dinge des Alltags</title>
+    <link>https://schluesseltechnologie-podcast.de/099-dinge-des-alltags</link>
+    <itunes:author>Xyrillian Noises</itunes:author>
+    <itunes:subtitle></itunes:subtitle>
+    <itunes:summary>Heute gibts den leicht aufgräumten Mitschnitt von den Datenspuren 2026. Darin findet erneut eine Buchbesprechung statt. Diesmal kommt das Buch von einem durchaus einflussreichen Designer u. a. von Apple.</itunes:summary>
+    <description>Heute gibts den leicht aufgräumten Mitschnitt von den Datenspuren 2026. Darin findet erneut eine Buchbesprechung statt. Diesmal kommt das Buch von einem durchaus einflussreichen Designer u. a. von Apple.</description>
+    <content:encoded>&lt;p&gt;Heute gibts den leicht aufgräumten Mitschnitt von den Datenspuren 2026. Darin findet erneut eine Buchbesprechung statt. Diesmal kommt das Buch von einem durchaus einflussreichen Designer u. a. von Apple.&lt;/p&gt;&lt;h2&gt;Shownotes&lt;/h2&gt;Wir lesen &amp;quot;Dinge des Alltags&amp;quot; (im englischen Original &amp;quot;The Design of Everyday Things&amp;quot;) von Donald A. Norman (Ingenieur und Designer, hat in den 1990ern bei Apple den Begriff &amp;quot;User Experience (UX)&amp;quot; geprägt). Xyrill und ttimeless haben beide die überarbeitete Neufassung von 2013 in englischer Sprache gelesen.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Vorbemerkung: MMM hatten wir bei archive.org gelesen, DoET hingegen hat Xyrill damals in der Unibibliothek gefunden -&amp;gt; Shoutout an Bibliotheken&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;aus dem Vorwort:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&amp;quot;Dies ist ein Einsteigerpaket für gutes Design. Es ist darauf ausgelegt, für jeden unterhaltsam und informativ zu sein: Laien, Techniker, Designer und Nichtdesigner. [...] wir sind alle Designer in dem Sinne, dass wir alle unser Leben, unsere Räumlichkeiten und unsere Vorgehensweisen bewusst gestalten. [...] Ein Ziel dieses Buches ist es, Ihnen Kontrolle über die Produkte in Ihrem Leben zurückzugeben: zu wissen, wie man gut nutzbare und verständliche Produkte wählt, und wie man diejenigen ausbessert, die es nicht sind.&amp;quot;
+&lt;ul&gt;
+&lt;li&gt;Beispiel für &amp;quot;wir sind alle Designer unseres Lebens&amp;quot;: Xyrill hat in der Vorbereitung viel zu viel Notizen gemacht, als er das Buch am Schreibtisch las -&amp;gt; Wechsel zum Lesen auf die Couch, damit neue Notizen etwas mehr Aufwand erfordern&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&amp;quot;Gutes Design ist tatsächlich sehr viel schwerer zu bemerken als schlechtes Design, unter anderem weil gute Designs so gut zu unseren Bedürfnissen passen, dass das Design selbst unsichtbar wird und sich uns andient, ohne selbst Aufmerksamkeit auf sich zu ziehen.&amp;quot;
+&lt;ul&gt;
+&lt;li&gt;vgl. Xyrills Definition von Infrastruktur (&amp;quot;wenn Leute unermüdlich daran arbeiten, dass nichts passiert&amp;quot;)&lt;/li&gt;
+&lt;li&gt;vgl. Name und Intention des Podcasts &lt;a href=&#34;https://99percentinvisible.org/about/the-show/&#34;&gt;99% Invisible&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Design kann nicht nur bei komplexer Technologie scheitern, sondern schon bei Türen &lt;a href=&#34;https://web.archive.org/web/20190911174516/http://1000awesomethings.com/wp-content/uploads/2010/09/what-do-you-do.jpg&#34;&gt;(Bildbeispiel)&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Norman erzählt amüsante Beispiele, unter anderem die &amp;quot;Kaffeekanne für Masochisten&amp;quot; vom Coverbild&lt;/li&gt;
+&lt;li&gt;unterliegendes Prinzip: &amp;quot;Eliminiere den Begriff &#39;menschliches Versagen&#39;.&amp;quot;
+&lt;ul&gt;
+&lt;li&gt;falsche Bedienung oft genug deswegen, weil das Produkt schlecht designt ist&lt;/li&gt;
+&lt;li&gt;Designer sollten davon ausgehen, dass alle Bedienfehler ihre eigene Schuld sind&lt;/li&gt;
+&lt;li&gt;mindestens sollten Produkte darauf ausgelegt sein, dass Menschen fehlbar sind (vgl. aktuelle Diskussion darum, wie man nichtdeterministische Chatbots in zuverlässige Abläufe einbetten kann)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;praktisches Prinzip: Wissen im Kopf vs. in der Welt abspeichern&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;als Teil von Produktdesign: Bedienungsanleitung ist nicht notwendig, wenn die Verwendung des Produktes aus seiner Benutzeroberfläche offensichtlich ist (z.B. Mikrowellenofen mit einem Drehrad für Leistung und einem für Zeit vs. Ofen mit 20 Knöpfen) -&amp;gt; Wissen in der Welt statt im Kopf&lt;/li&gt;
+&lt;li&gt;aber: Wissen im Kopf ist schneller (vgl. Tippen mit 10-Finger-System vs. Adler-Suchmethode)&lt;/li&gt;
+&lt;li&gt;als Teil des Alltagsablaufs: z.B. am Abend den Wäscheständer aufstellen als Erinnerung, dass am Morgen gewaschene Wäsche aufzuhängen ist&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Grundkonzept 1: &lt;strong&gt;Entdeckbarkeit&lt;/strong&gt; (&amp;quot;Discoverability&amp;quot;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;vgl. wie Xyrill erst nach mehreren Jahren gelernt hat, dass die iOS-Kalender-App eine Wochenansicht hat&lt;/li&gt;
+&lt;li&gt;Positivbeispiel: klassische UI-Menüs, wo bei den Einträgen auch die Tastenkürzel dabeistehen -&amp;gt; gute Entdeckbarkeit für neue Nutzer, aber Lernpotential für Power User&lt;/li&gt;
+&lt;li&gt;&amp;quot;Viele Produkte entziehen sich unserem Verständnis einfach deswegen, weil sie zu viele Funktionen und Regler haben.&amp;quot;
+&lt;ul&gt;
+&lt;li&gt;vgl. Mikrowellenöfen&lt;/li&gt;
+&lt;li&gt;vgl. Steuererklärung (Dark Pattern?)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Grundkonzept 2: &lt;strong&gt;Feedback&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;menschliches Handeln im Alltag basiert auf kontinuierlichem, sofortigem Feedback
+&lt;ul&gt;
+&lt;li&gt;z.B. Ergreifen eines Glases deutlich schwerer, wenn man nicht hingucken darf/kann&lt;/li&gt;
+&lt;li&gt;man stelle sich vor, wenn man die eigenen Handbewegungen nur mit einer Sekunde Verzögerung sehen würde...&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;UX-Negativbeispiel: Nutzer, die denselben Knopf zig-mal drücken (z.B. den Anforderungsknopf einer Fußgängerampel), weil das System seinen internen Zustand nicht ordentlich signalisiert&lt;/li&gt;
+&lt;li&gt;auf dem anderen Ende des Spektrums: so viel unnützes Feedback (z.B. Piepen bei jedem Knopfdruck), dass der Nutzer lernt, Feedback zu ignorieren, selbst wenn es dann mal wichtig ist&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Grundkonzept 3: &lt;strong&gt;konzeptionelles Modell&lt;/strong&gt; eines Produktes, anhanddessen man seine Verhaltensweisen, Bedienungsmuster und Fehlerzustände nachvollziehen kann&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Gegenrede zu RTFM: von Programmierern oder Ingenieuren designte Produkte haben oft ein starkes konzeptionelles Modell (z.B. &lt;a href=&#34;https://shafiul.github.io/gitbook/1_the_git_object_model.html&#34;&gt;die Objekt-Datenbank bei Git&lt;/a&gt;), kommunizieren dies aber dem Nutzer nicht ordentlich&lt;/li&gt;
+&lt;li&gt;bei Alltagsgegenständen wie einer Schere meist kein Problem, aber bei komplexen Maschinen und bei Software Trennung zwischen dem konzeptionellen Modell im Kopf des Designers (das sich im Design, Handbuch etc. niederschlägt) und dem im Kopf des Nutzers (das aus dem Design, Handbuch etc. abgeleitet wird)&lt;/li&gt;
+&lt;li&gt;vgl. warum Xyrill beim Lernen neuen Frameworks lieber bei der konzeptionellen Basis anfängt als bei Hands-On-Beispielen (Anekdote zur Lernerfahrung mit React bei Xyrill und bei einem Kollegen)&lt;/li&gt;
+&lt;li&gt;vgl. warum man in der Fahrschule lernt, wie Motoren funktionieren (und warum das heute kaum noch hilfreich ist)&lt;/li&gt;
+&lt;li&gt;aber: Modell muss auch der Realität entsprechen und darf insbesondere im Fehlerfall nicht versagen (vgl. browserbasierte Anwendungen, die sich verhalten wie lokal installierte Anwendungen... bis das Internet oder der Server ausfällt und bizarre Zustände eintreten)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Grundkonzept 4: &lt;strong&gt;Affordances&lt;/strong&gt; (&amp;quot;Aufforderungs-/Angebotscharakter&amp;quot;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Definition: ein Verhältnis zwischen einem Objekt und seinem Nutzer (z.B. ein Stuhl &amp;quot;fordert auf&amp;quot; zum Sitzen bzw. &amp;quot;erlaubt&amp;quot; Sitzen, indem er eine Sitzfläche hat; er erlaubt außerdem z.B. je nach Stärke des Nutzers das Tragen oder evtl. das Stapeln)&lt;/li&gt;
+&lt;li&gt;problematisches Beispiel: Glas erlaubt Hindurchsehen, aber erlaubt keine Passage, was bei Unachtsamkeit zu Verletzungsrisiko führt&lt;/li&gt;
+&lt;li&gt;Problem: nicht alle Affordances treffen auf alle Nutzer zu (z.B. Knopf auf dem Bildschirm zum Auslösen einer Aktion problematisch für Nutzer ohne Hände oder mit vollen Händen)
+&lt;ul&gt;
+&lt;li&gt;vgl. STP081/083/085 zu Barrierefreiheit&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Grundkonzept 5: &lt;strong&gt;Kennzeichen&lt;/strong&gt; (&amp;quot;Signifiers&amp;quot;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Definition: etwas, das dem Nutzer eine (evtl. anderweitig unsichtbare) Affordance kommuniziert (entweder die Affordance selbst, oder ein Symbol mit dem entsprechenden Kommunikationseffekt)&lt;/li&gt;
+&lt;li&gt;Türbeispiel von vorhin: ein Griff ist ein Kennzeichen für eine Tür, die Ziehen erlaubt; Griff plus Beschriftung &amp;quot;Push&amp;quot; sind zwei widersprüchliche Kennzeichen&lt;/li&gt;
+&lt;li&gt;in digitalen UIs: Darstellung von Knöpfen als dreidimensionale Objekte, um Anklick-/Antippbarkeit zu signalisieren (seit &amp;quot;Flat Design&amp;quot; aus der Mode gekommen...)&lt;/li&gt;
+&lt;li&gt;Signifiers als (unbewusste) Werkzeuge, mit denen wir das &lt;strong&gt;konzeptionelle Modell&lt;/strong&gt; der &lt;strong&gt;Affordances&lt;/strong&gt; bauen&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Grundkonzept 6: &lt;strong&gt;Beschränkungen&lt;/strong&gt; (&amp;quot;Constraints&amp;quot;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Definition: Aspekte des Designs, die dem Benutzer erlauben, &amp;quot;Wissen aus der Welt&amp;quot; zu extrahieren&lt;/li&gt;
+&lt;li&gt;physische Beschränkungen: z.B. Stecker passen nur in die passenden Buchsen, z.B. Dateiauswahldialoge erlauben nur unterstützte Formate (eine TXT-Datei passt nicht in ein PNG-förmiges Loch), z.B. Tür ohne Griff kann nur gedrückt und nicht gezogen werden
+&lt;ul&gt;
+&lt;li&gt;Gegenbeispiel: Stecker mit unklarer Orientierung (vgl. USB-A vs. USB-C)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;kulturelle Beschränkungen: z.B. Grün heißt Fahren und Rot heißt Anhalten, z.B. Schlüssel werden mit der glatten Seite des Bartes nach oben eingeführt, z.B. warum wir uns in einem unbekannten Restaurant zurechtfinden
+&lt;ul&gt;
+&lt;li&gt;Gegenbeispiel: alle Verwirrung über Etiquette betreffend neue Geräte (z.B. ist es akzeptabel, Smart Glasses in der Öffentlichkeit zu tragen?)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;semantische Beschränkungen: z.B. ein Regenschirm ist nach oben zu richten, nicht nach unten&lt;/li&gt;
+&lt;li&gt;logische Beschränkungen: z.B. wenn man nach der Reparatur alles zusammensetzt und Teile übrig bleiben, hat man was falsch gemacht
+&lt;ul&gt;
+&lt;li&gt;enthält auch vordefinierte Abfolgen von Schritten: z.B. das Fahren eines Autos erfordert das Drehen des Zündschlosses, z.B. Fahren einer Lokomotive erfordert regelmäßiges Drücken des Totmannschalters, z.B. Schließen eines Programmes führt bei ungesicherten Änderungen zu Nachfrage&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Grundkonzept 7: &lt;strong&gt;Mappings&lt;/strong&gt; (&amp;quot;Abbildungen/Zuordnungen&amp;quot;)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Definition: Arrangement von Bedienmöglichkeiten entsprechend eines konzeptionellen Modells&lt;/li&gt;
+&lt;li&gt;Beispiel eines räumlichen Mappings: &lt;a href=&#34;https://img.medicalexpo.com/images_me/photo-g/67993-14886809.jpg&#34;&gt;Bedienpanel eines Krankenhausbettes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;sinnvolle Mappings können je nach Nutzer unterschiedlich sein, vgl. Scrollrichtung beim Mausrad oder Touchpad&lt;/li&gt;
+&lt;li&gt;hieraus auch Ableitung vieler klassischer Regeln für UI-Design, die sich auf Gruppierung und visuelle Hierarchie beziehen&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Normans stärkste Position: &amp;quot;menschliches Versagen&amp;quot; als Fehlerursache ist fast immer Bullshit, das eigentliche Problem ist schlechtes Design&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;z.B. &lt;a href=&#34;https://en.wikipedia.org/wiki/2018_Hawaii_false_missile_alert&#34;&gt;fehlerhafte Warnung vor Nuklearschlag auf Hawaii 2018&lt;/a&gt;, weil der zuständige Bediener die Menüeinträge für echten Alarm und Testalarm verwechselt hat -&amp;gt; Warum war diese Verwechselung möglich? -&amp;gt; schlechtes Design&lt;/li&gt;
+&lt;li&gt;menschliches Versagen ist natürlich nicht vollständig auszuschließen, aber im Post-Mortem nach schlechtem Design suchen ist produktiver als die Hände in die Luft zu werfen oder Sündenböcke zu suchen
+&lt;ul&gt;
+&lt;li&gt;Norman fordert dementsprechend auch eine positive Fehlerkultur, indem das aktive Anhalten und Analysieren von ungewöhnlichen Situationen honoriert wird (vgl. &lt;a href=&#34;https://de.wikipedia.org/w/index.php?title=Toyota-Produktionssystem&amp;amp;oldid=268327586&#34;&gt;Toyota-Produktionssystem&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&amp;quot;Physische Beschränkungen werden von Designern gut verstanden; mentale Beschränkungen sind größtenteils unverstanden.&amp;quot; -&amp;gt; Parallele zu Stigmatisierung psychischer Krankheiten&lt;/li&gt;
+&lt;li&gt;vgl. &lt;a href=&#34;https://cwe.mitre.org/data/definitions/655.html&#34;&gt;CWE-655: Unzureichende Psychologische Akzeptabilität&lt;/a&gt; aus STP080&lt;/li&gt;
+&lt;li&gt;praktisches Werkzeug: Checklisten -&amp;gt; vgl. Winken beim VOC, vgl. &lt;a href=&#34;https://de.wikipedia.org/w/index.php?title=Shisa_kanko&amp;amp;oldid=245939559&#34;&gt;Shisa Kanko (Zeigen und Nennen)&lt;/a&gt;, vgl. Xyrills Star-Trek-Anekdote&lt;/li&gt;
+&lt;li&gt;Norman führt weiter eine umfangreiche Klassifikation von Kategorien menschlicher Fehler ein, die wir hier (wie vieles andere, z.B. das ganze Kapitel zu Design Thinking) aus Platzgründen auslassen&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;zum Stil des Buches:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;regelmäßige Oszillation zwischen Lehrbuchcharakter (Einführungen von Terminologien und Klassifikationen) und Tiraden auf schlecht designte Alltagsgegenstände&lt;/li&gt;
+&lt;li&gt;teilweise etwas aus der Zeit gefallene oder im deutschen Kontext unpassende Alltagsbeispiele (z.B. Verbindungsgeräusche im Festnetztelefon als Beispiel für Soundfeedback) -&amp;gt; vllt. müssen wir als nächstes &lt;a href=&#34;https://de.wikipedia.org/w/index.php?title=Die_Verkrempelung_der_Welt&amp;amp;oldid=264276839&#34;&gt;Die Verkrempelung der Welt&lt;/a&gt; lesen&lt;/li&gt;
+&lt;li&gt;Xyrill (als Nichtautofahrer) ist besonders aufgefallen, wie viele der Praxisbeispiele mit Autos und dem Straßenverkehr zu tun haben&lt;/li&gt;
+&lt;li&gt;aber: selbst wenn die Beispiele nicht resonieren, fallen einem doch immer sofort zig Beispiele aus der eigenen Erfahrung ein, die die vorgestellten Prinzipien untermauern
+&lt;ul&gt;
+&lt;li&gt;in diesem Sinne ist das Buch zeitlos: Technologie ändert sich, aber die menschliche Psychologie bleibt gleich&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Abendgedanken 1: Design als Spannungsfeld verschiedener Anforderungen&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;hier besprochen: muss gut/angenehm bedienbar sein&lt;/li&gt;
+&lt;li&gt;aber auch: muss zuverlässig sein, muss einen großen Funktionsumfang haben, muss kostengünstig herstellbar sein, muss schnell auf den Markt, muss auf dem Markt bestehen, etc.&lt;/li&gt;
+&lt;li&gt;vgl. wie Xyrill (auf Arbeit u.a. befasst mit Nutzungsmessung für Abrechungszwecke) ständig Technikern erklären muss, dass die ganzen tollen neuen Features nichts nützen, wenn sie nicht abgerechnet werden können&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Abendgedanken 2: &amp;quot;Dieselbe Technologie, die unser Leben vereinfacht, indem sie in jedem Gerät immer mehr Funktionen anbietet, verkompliziert gleichermaßen das Leben, indem das Gerät schwieriger zu erlernen und schwieriger zu benutzen wird. Dies ist das Paradox der Technologie und die Herausforderung des Designers.&amp;quot;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Menschen können nur soundso viel mentale Komplexität vertragen; und das hier ist definitiv nicht die Art von Welt, auf die uns die Evolution vorbereitet hat&lt;/li&gt;
+&lt;li&gt;die Vereinfachung der &amp;quot;Dinge des Alltags&amp;quot; ist auch ein Akt des Widerstandes, damit wir unsere mentale Kapazität den Dingen widmen können, die uns wirklich wichtig sind&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;ttimeless` Podcastempfehlungen:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.hoerspielundfeature.de/hoerspiel-102.html&#34;&gt;Deutschlandfunk Hörspielfeed&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;Hit and miss, je Episode reinhören und entscheiden&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.hoerspielundfeature.de/menschen-im-hotel-folge-1-100.html&#34;&gt;&amp;quot;Menschen im Hotel&amp;quot;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.hoerspielundfeature.de/peymannbeschimpfung-106.html&#34;&gt;&amp;quot;Peymannbeschimpfung&amp;quot;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.hoerspielundfeature.de/philipp-lahm-hoerspiel-ueber-das-durchschnittliche-leben-100.html&#34;&gt;&amp;quot;Philipp Lahm - Hörspiel über das duchschnittliche Leben&amp;quot;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.deutschlandfunk.de/das-orakel-spricht-trailer-100.html&#34;&gt;&amp;quot;Das Orakel spricht&amp;quot; nach der Graphic Novel von Liv Stömquist&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.br.de/radio/bayern2/radiodoku-104.html&#34;&gt;Wild Wild Web - Geschichten aus dem Internet&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://im-sorry-dave.podigee.io/&#34;&gt;I`m sorry, Dave&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://www.hr2.de/podcasts/hoerspiel/unter-dem-gras-darueber/&#34;&gt;Unter dem Gras darüber | 100 Jahre erlebte Geschichte&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content:encoded>
+      <chapters xmlns="http://podlove.de/simple-chapters">
+          <chapter start="00:00:00" title="Intro"  />
+          <chapter start="00:18:18" title="Wissen im Kopf vs. in der Welt abspeichern"  />
+          <chapter start="00:24:51" title="Grundkonzept 1: Entdeckbarkeit"  />
+          <chapter start="00:30:46" title="Grundkonzept 2: Feedback"  />
+          <chapter start="00:35:41" title="Grundkonzept 3: Konzeptionelles Modell"  />
+          <chapter start="00:45:43" title="Grundkonzept 4: Affordances"  />
+          <chapter start="00:52:06" title="Grundkonzept 5: Kennzeichen"  />
+          <chapter start="00:55:19" title="Grundkonzept 6: Beschränkungen"  />
+          <chapter start="01:00:55" title="Grundkonzept 7: Mappings"  />
+          <chapter start="01:06:33" title="Menschliches Versagen"  />
+          <chapter start="01:15:17" title="Zum Stil des Buches"  />
+          <chapter start="01:20:54" title="Abendgedanken"  />
+      </chapters>
+      <enclosure length="88042160" url="https://dl.xyrillian.de/noises/stp-099-dinge-des-alltags.mp3" type="audio/mpeg"/>
+      <enclosure length="55707480" url="https://dl.xyrillian.de/noises/stp-099-dinge-des-alltags.ogg" type="audio/ogg"/>
+      <enclosure length="32676750" url="https://dl.xyrillian.de/noises/stp-099-dinge-des-alltags.opus" type="audio/opus"/>
+    <guid>https://xyrillian.de/id/stp/099-dinge-des-alltags/</guid>
+    <pubDate>Thu, 26 Nov 2026 20:30:00 GMT</pubDate>
+    <itunes:duration>91:16</itunes:duration>
+    <itunes:explicit>no</itunes:explicit>
+  </item>
+  <item>
+    <itunes:episodeType>full</itunes:episodeType>
     <itunes:title>STP098: Proxying</itunes:title>
     <itunes:episode>98</itunes:episode>
     <itunes:season>1</itunes:season>
